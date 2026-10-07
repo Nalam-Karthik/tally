@@ -1,0 +1,2 @@
+# 2026-10-07 arm64 CPython 3.13.5
+{"items": 100124, "ingest_s": 1.59, "first_run_s": 5.35, "rerun_s": 1.39, "matches": 49470, "breaks_opened": 789, "rerun_new_matches": 0, "rerun_breaks_opened": 0}
